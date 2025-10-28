@@ -4,12 +4,15 @@ TBAna_Electrons.py and TBAna_Had.py are used to study the electromagnetic and ha
 They output a number of plots showing different variables and energy dependences, for example considering energy barycentre / timing / spatial distribution asymmetries.
 Usage:
 ```
-    python3 TBAna_Electrons.py
+python3 TBAna_Electrons.py
+
 ```
 In the first few lines of each script, the input folder path should be changed, depending on the location of the files to be used in the analysis.
 Both files also produce a file called DRcaloData.csv, which contains energy response parameters of the calorimeter. This is read by the third file called TBAna_Plot.py that produced linearity and energy resolution plots.
 It can be run with 
-``` python3 TBAna_Plot.py --particle=Electrons/Pions
+```
+python3 TBAna_Plot.py --particle=Electrons/Pions
+
 ```
 
 The file TowerResponseOverY.py loops over all towers in the calorimeter and takes the profile of the observed energy (S and C channels) over the Y coordinate given by the delay wire chambers.
